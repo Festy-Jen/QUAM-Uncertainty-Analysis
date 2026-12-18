@@ -29,6 +29,7 @@ The original `pip freeze` from the development environment is preserved in `requ
 
 ## Prediction data (not included)
 
+Verified tensor shapes and SHA-256 prefixes for all nine files are recorded in `RUN_LEDGER.csv`: MNIST and EMNIST contain 10000 test inputs each, and CIFAR-10 contains 1000 test inputs.
 Put the **trusted** `.pkl` files generated from the original QUAM code in `data/`:
 
 
@@ -91,6 +92,7 @@ See `python <script>.py --help` for full argument lists. Passing `--n-samples 10
 
 ## What the output means (and does not mean)
 
+- A verified weighting diagnostic (`experiments/weighting/check_quam_weighting.py`) was run on the first 100 examples of `data/quam_mnist_preds.pkl` across $T \in \{0.001, 0.01, 0.1, 1.0\}$ (logged in `RUN_LEDGER.csv`), confirming the sensitivity reported in Table 4 of the report.
 - **Setting A:** entropy of the mean sampled prediction minus mean sample entropy (conventional predictive disagreement).
 - **Setting B:** reference-model entropy and expected `KL(reference || sampled model)` (the original QUAM formulation).
 - Both decompositions are applied to all three methods. The **sampling method** and **uncertainty formula** are separate experimental decisions.
@@ -110,7 +112,7 @@ py_combined.py             four-panel MCDO vs Ensembles extreme-point plot
 run_all.py                 command-line figure reproduction entry point
 tests/                     synthetic regression and end-to-end smoke tests
 results/                   selected example figures plus newly generated outputs
-RUN_LEDGER.csv             template for documenting original prediction runs
+RUN_LEDGER.csv             verified provenance, tensor shapes, hashes, and diagnostic notes
 ```
 
 ## Reproducibility checklist
