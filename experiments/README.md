@@ -3,6 +3,6 @@
 These files supplement the central image prediction analysis. They are deliberately separate from the main `run_all.py` workflow.
 
 - `experiments/llm/`: an exploratory Qwen output-head perturbation notebook and an audit summary of saved MAQA*/AmbigQA* results. This does **not** implement QUAM.
-- `experiments/weighting/`: a transparent independent *reconstruction* of the weighting sensitivity diagnostic. The original script used to obtain the historical results was not available; this new script must be checked against the real QUAM MNIST pickle before it can be described as numerical reproduction.
+- `experiments/weighting/`: a reconstructed weighting sensitivity diagnostic (`check_quam_weighting.py`), verified against the saved QUAM MNIST pickle (`data/quam_mnist_preds.pkl`, reproducing Table 4).
 
 Do not place original large prediction files, model checkpoints, or Colab outputs in the public source repository.

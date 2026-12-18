@@ -15,4 +15,4 @@ The separately audited historical files yielded:
 
 Those aggregates are in `saved_results_audit.csv`; raw historical `.pkl` files are **not included**. The original AmbigQA* plots cannot be interpreted as representative whole-dataset correlations because of severe nonfinite outputs. The notebook is syntax-checked but has not been rerun with Qwen during repository preparation.
 
-To inspect saved results in Colab, point `SAVED_RESULTS` in the notebook at a trusted `quam_maqa_results.pkl` or `quam_ambigqa_results.pkl` file. The notebook reports the jointly finite fraction explicitly and plots only that subset. Only unpickle files from trusted sources.
+To inspect saved results in Colab, point `SAVED_RESULTS` in the notebook at a trusted `quam_maqa_results.pkl` or `quam_ambigqa_results.pkl` file. The notebook reports the jointly finite fraction explicitly and plots only that subset. 
